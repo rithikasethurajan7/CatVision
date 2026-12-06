@@ -1,0 +1,28 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Secret files
+.env
+.env.local
+secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Large datasets
+*.zip
+data/
+datasets/
+
+# Temporary files
+.DS_Store
